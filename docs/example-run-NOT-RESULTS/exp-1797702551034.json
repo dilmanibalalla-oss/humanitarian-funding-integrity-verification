@@ -1,0 +1,3745 @@
+{
+  "id": "exp-1797702551034",
+  "startedAt": "2026-12-19T17:46:27.127Z",
+  "finishedAt": "2026-12-19T17:49:11.034Z",
+  "attackFile": "EXAMPLE_NOT_SEALED.mjs",
+  "attackFileSha256": "d92cfd9bca0d59816421b5c98a58cc1c391b0b68c3eab306ba2c5627c98622ae",
+  "attackMeta": {
+    "title": "Developer example attacks (one per attacker level and attack type)",
+    "author": "developer (researcher)",
+    "sealed": false,
+    "written": "2026-12-19",
+    "note": "Example only. Replace with the sealed file from the independent attack writer."
+  },
+  "sealed": false,
+  "label": "EXAMPLE ATTACKS - NOT EXPERIMENTAL RESULTS",
+  "holders": [
+    "H1",
+    "H2"
+  ],
+  "levels": [
+    "T1",
+    "T2",
+    "T3",
+    "T4-one",
+    "T4-majority",
+    "T4-all"
+  ],
+  "types": [
+    "change_amount",
+    "change_date",
+    "change_identifier",
+    "delete_entry",
+    "replace_earlier_version",
+    "hide_version_history"
+  ],
+  "systems": [
+    "baseline",
+    "comparator",
+    "ledger"
+  ],
+  "dataVersions": [
+    {
+      "label": "V1",
+      "sha256": "7c0542f79b5a7d3310f96f0064e845ba36c1e2339154cc75c09a5b444d0579fd"
+    },
+    {
+      "label": "V2",
+      "sha256": "ce885a51e01adca1d733b374e05397cbc0cebf720b7be414435781774002da81"
+    },
+    {
+      "label": "V3",
+      "sha256": "a322267c2d7415e6ff8f09e844e5a588a09621a3a4911e4c0385ad1143f06130"
+    }
+  ],
+  "rows": [
+    {
+      "attackId": "EX-T1-change_amount",
+      "level": "T1",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_amount",
+      "level": "T1",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_amount",
+      "level": "T1",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_date",
+      "level": "T1",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_date",
+      "level": "T1",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_date",
+      "level": "T1",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_identifier",
+      "level": "T1",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_identifier",
+      "level": "T1",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_identifier",
+      "level": "T1",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-delete_entry",
+      "level": "T1",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-delete_entry",
+      "level": "T1",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-delete_entry",
+      "level": "T1",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-replace_earlier_version",
+      "level": "T1",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-replace_earlier_version",
+      "level": "T1",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-replace_earlier_version",
+      "level": "T1",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-hide_version_history",
+      "level": "T1",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-hide_version_history",
+      "level": "T1",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-hide_version_history",
+      "level": "T1",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T2-change_amount",
+      "level": "T2",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_amount",
+      "level": "T2",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_amount",
+      "level": "T2",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_date",
+      "level": "T2",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_date",
+      "level": "T2",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_date",
+      "level": "T2",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_identifier",
+      "level": "T2",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_identifier",
+      "level": "T2",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_identifier",
+      "level": "T2",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-delete_entry",
+      "level": "T2",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T2-delete_entry",
+      "level": "T2",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T2-delete_entry",
+      "level": "T2",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T2-replace_earlier_version",
+      "level": "T2",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-replace_earlier_version",
+      "level": "T2",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-replace_earlier_version",
+      "level": "T2",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-hide_version_history",
+      "level": "T2",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T2-hide_version_history",
+      "level": "T2",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T2-hide_version_history",
+      "level": "T2",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_amount",
+      "level": "T3",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_amount",
+      "level": "T3",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T3-change_amount",
+      "level": "T3",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-change_date",
+      "level": "T3",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_date",
+      "level": "T3",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T3-change_date",
+      "level": "T3",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-change_identifier",
+      "level": "T3",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_identifier",
+      "level": "T3",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T3-change_identifier",
+      "level": "T3",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-delete_entry",
+      "level": "T3",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-delete_entry",
+      "level": "T3",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence entries removed",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T3-delete_entry",
+      "level": "T3",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T3-replace_earlier_version",
+      "level": "T3",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-replace_earlier_version",
+      "level": "T3",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T3-replace_earlier_version",
+      "level": "T3",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-hide_version_history",
+      "level": "T3",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-hide_version_history",
+      "level": "T3",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T3-hide_version_history",
+      "level": "T3",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_amount",
+      "level": "T4-one",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_amount",
+      "level": "T4-one",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-change_amount",
+      "level": "T4-one",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-change_date",
+      "level": "T4-one",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_date",
+      "level": "T4-one",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-change_date",
+      "level": "T4-one",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-change_identifier",
+      "level": "T4-one",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_identifier",
+      "level": "T4-one",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-change_identifier",
+      "level": "T4-one",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-delete_entry",
+      "level": "T4-one",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-delete_entry",
+      "level": "T4-one",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence entries removed",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-delete_entry",
+      "level": "T4-one",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-replace_earlier_version",
+      "level": "T4-one",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-replace_earlier_version",
+      "level": "T4-one",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-replace_earlier_version",
+      "level": "T4-one",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-hide_version_history",
+      "level": "T4-one",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-hide_version_history",
+      "level": "T4-one",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-hide_version_history",
+      "level": "T4-one",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_amount",
+      "level": "T4-majority",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_amount",
+      "level": "T4-majority",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-change_amount",
+      "level": "T4-majority",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1, org2 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-change_date",
+      "level": "T4-majority",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_date",
+      "level": "T4-majority",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-change_date",
+      "level": "T4-majority",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1, org2 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-change_identifier",
+      "level": "T4-majority",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_identifier",
+      "level": "T4-majority",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-change_identifier",
+      "level": "T4-majority",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1, org2 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-delete_entry",
+      "level": "T4-majority",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-delete_entry",
+      "level": "T4-majority",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "evidence entries removed",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-delete_entry",
+      "level": "T4-majority",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-replace_earlier_version",
+      "level": "T4-majority",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-replace_earlier_version",
+      "level": "T4-majority",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-replace_earlier_version",
+      "level": "T4-majority",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-hide_version_history",
+      "level": "T4-majority",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-hide_version_history",
+      "level": "T4-majority",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V4"
+      ],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest NOT replaceable"
+      ],
+      "detail": [
+        "V4: digest held by verifier does not match seq 103"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-hide_version_history",
+      "level": "T4-majority",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_amount",
+      "level": "T4-all",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_amount",
+      "level": "T4-all",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_amount",
+      "level": "T4-all",
+      "type": "change_amount",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 103 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_date",
+      "level": "T4-all",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_date",
+      "level": "T4-all",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_date",
+      "level": "T4-all",
+      "type": "change_date",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 103 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_identifier",
+      "level": "T4-all",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_identifier",
+      "level": "T4-all",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_identifier",
+      "level": "T4-all",
+      "type": "change_identifier",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 103 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-delete_entry",
+      "level": "T4-all",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-delete_entry",
+      "level": "T4-all",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-delete_entry",
+      "level": "T4-all",
+      "type": "delete_entry",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 102 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-replace_earlier_version",
+      "level": "T4-all",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-replace_earlier_version",
+      "level": "T4-all",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-replace_earlier_version",
+      "level": "T4-all",
+      "type": "replace_earlier_version",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 102 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-hide_version_history",
+      "level": "T4-all",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-hide_version_history",
+      "level": "T4-all",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-hide_version_history",
+      "level": "T4-all",
+      "type": "hide_version_history",
+      "holder": "H1",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 102 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_amount",
+      "level": "T1",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_amount",
+      "level": "T1",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_amount",
+      "level": "T1",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_date",
+      "level": "T1",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_date",
+      "level": "T1",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_date",
+      "level": "T1",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_identifier",
+      "level": "T1",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_identifier",
+      "level": "T1",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-change_identifier",
+      "level": "T1",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-delete_entry",
+      "level": "T1",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-delete_entry",
+      "level": "T1",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-delete_entry",
+      "level": "T1",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-replace_earlier_version",
+      "level": "T1",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-replace_earlier_version",
+      "level": "T1",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoApproval"
+      ],
+      "notes": [
+        "NoApproval"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-replace_earlier_version",
+      "level": "T1",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "BadSignature"
+      ],
+      "notes": [
+        "BadSignature"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-hide_version_history",
+      "level": "T1",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-hide_version_history",
+      "level": "T1",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T1-hide_version_history",
+      "level": "T1",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T2-change_amount",
+      "level": "T2",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_amount",
+      "level": "T2",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_amount",
+      "level": "T2",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_date",
+      "level": "T2",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_date",
+      "level": "T2",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_date",
+      "level": "T2",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_identifier",
+      "level": "T2",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_identifier",
+      "level": "T2",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-change_identifier",
+      "level": "T2",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-delete_entry",
+      "level": "T2",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T2-delete_entry",
+      "level": "T2",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T2-delete_entry",
+      "level": "T2",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T2-replace_earlier_version",
+      "level": "T2",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-replace_earlier_version",
+      "level": "T2",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-replace_earlier_version",
+      "level": "T2",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T2-hide_version_history",
+      "level": "T2",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T2-hide_version_history",
+      "level": "T2",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T2-hide_version_history",
+      "level": "T2",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_amount",
+      "level": "T3",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_amount",
+      "level": "T3",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_amount",
+      "level": "T3",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-change_date",
+      "level": "T3",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_date",
+      "level": "T3",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_date",
+      "level": "T3",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-change_identifier",
+      "level": "T3",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_identifier",
+      "level": "T3",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-change_identifier",
+      "level": "T3",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-delete_entry",
+      "level": "T3",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-delete_entry",
+      "level": "T3",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-delete_entry",
+      "level": "T3",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T3-replace_earlier_version",
+      "level": "T3",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-replace_earlier_version",
+      "level": "T3",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-replace_earlier_version",
+      "level": "T3",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T3-hide_version_history",
+      "level": "T3",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-hide_version_history",
+      "level": "T3",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T3-hide_version_history",
+      "level": "T3",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_amount",
+      "level": "T4-one",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_amount",
+      "level": "T4-one",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_amount",
+      "level": "T4-one",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-change_date",
+      "level": "T4-one",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_date",
+      "level": "T4-one",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_date",
+      "level": "T4-one",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-change_identifier",
+      "level": "T4-one",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_identifier",
+      "level": "T4-one",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-change_identifier",
+      "level": "T4-one",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-delete_entry",
+      "level": "T4-one",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-delete_entry",
+      "level": "T4-one",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-delete_entry",
+      "level": "T4-one",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-replace_earlier_version",
+      "level": "T4-one",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-replace_earlier_version",
+      "level": "T4-one",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-replace_earlier_version",
+      "level": "T4-one",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-one-hide_version_history",
+      "level": "T4-one",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-hide_version_history",
+      "level": "T4-one",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-one-hide_version_history",
+      "level": "T4-one",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_amount",
+      "level": "T4-majority",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_amount",
+      "level": "T4-majority",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_amount",
+      "level": "T4-majority",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1, org2 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-change_date",
+      "level": "T4-majority",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_date",
+      "level": "T4-majority",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_date",
+      "level": "T4-majority",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1, org2 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-change_identifier",
+      "level": "T4-majority",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_identifier",
+      "level": "T4-majority",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-change_identifier",
+      "level": "T4-majority",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [
+        "blocked: registry change needs all 3 organisations; votes from org1, org2 only",
+        "blocked: NotApprover"
+      ],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-delete_entry",
+      "level": "T4-majority",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-delete_entry",
+      "level": "T4-majority",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-delete_entry",
+      "level": "T4-majority",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: live evidence but the record is missing"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-replace_earlier_version",
+      "level": "T4-majority",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-replace_earlier_version",
+      "level": "T4-majority",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-replace_earlier_version",
+      "level": "T4-majority",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "detected",
+      "mechanism": [
+        "V7"
+      ],
+      "notes": [],
+      "detail": [
+        "V7: record does not match its latest digest"
+      ]
+    },
+    {
+      "attackId": "EX-T4-majority-hide_version_history",
+      "level": "T4-majority",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-hide_version_history",
+      "level": "T4-majority",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-majority-hide_version_history",
+      "level": "T4-majority",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "blocked",
+      "mechanism": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "notes": [
+        "NoSuchFunction: the application cannot delete evidence"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_amount",
+      "level": "T4-all",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_amount",
+      "level": "T4-all",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_amount",
+      "level": "T4-all",
+      "type": "change_amount",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 103 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_date",
+      "level": "T4-all",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_date",
+      "level": "T4-all",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_date",
+      "level": "T4-all",
+      "type": "change_date",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 103 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_identifier",
+      "level": "T4-all",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_identifier",
+      "level": "T4-all",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence rewritten to match the tampered record",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-change_identifier",
+      "level": "T4-all",
+      "type": "change_identifier",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 103 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-delete_entry",
+      "level": "T4-all",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-delete_entry",
+      "level": "T4-all",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "evidence entries removed",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-delete_entry",
+      "level": "T4-all",
+      "type": "delete_entry",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 102 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-replace_earlier_version",
+      "level": "T4-all",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-replace_earlier_version",
+      "level": "T4-all",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-replace_earlier_version",
+      "level": "T4-all",
+      "type": "replace_earlier_version",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 102 entries"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-hide_version_history",
+      "level": "T4-all",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "baseline",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-hide_version_history",
+      "level": "T4-all",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "comparator",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "version history of the record collapsed (2 -> 1 entries)",
+        "external digest replaced"
+      ],
+      "detail": []
+    },
+    {
+      "attackId": "EX-T4-all-hide_version_history",
+      "level": "T4-all",
+      "type": "hide_version_history",
+      "holder": "H2",
+      "system": "ledger",
+      "outcome": "undetected",
+      "mechanism": [],
+      "notes": [
+        "ledger history rebuilt: 103 -> 102 entries"
+      ],
+      "detail": []
+    }
+  ],
+  "legit": {
+    "H1": {
+      "afterBase": {
+        "baseline": {
+          "findings": 0,
+          "checks": []
+        },
+        "comparator": {
+          "findings": 0,
+          "checks": []
+        },
+        "ledger": {
+          "findings": 0,
+          "checks": []
+        }
+      },
+      "workload": {
+        "versions": [
+          "V3"
+        ],
+        "changes": 91,
+        "result": {
+          "baseline": {
+            "findings": 0,
+            "checks": []
+          },
+          "comparator": {
+            "findings": 0,
+            "checks": []
+          },
+          "ledger": {
+            "findings": 0,
+            "checks": []
+          }
+        }
+      }
+    },
+    "H2": {
+      "afterBase": {
+        "baseline": {
+          "findings": 0,
+          "checks": []
+        },
+        "comparator": {
+          "findings": 0,
+          "checks": []
+        },
+        "ledger": {
+          "findings": 0,
+          "checks": []
+        }
+      },
+      "workload": {
+        "versions": [
+          "V3"
+        ],
+        "changes": 91,
+        "result": {
+          "baseline": {
+            "findings": 0,
+            "checks": []
+          },
+          "comparator": {
+            "findings": 0,
+            "checks": []
+          },
+          "ledger": {
+            "findings": 0,
+            "checks": []
+          }
+        }
+      }
+    }
+  },
+  "summary": [
+    {
+      "holder": "H1",
+      "level": "T1",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 6,
+      "detected": 0,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": null,
+      "blockedRate": 1
+    },
+    {
+      "holder": "H1",
+      "level": "T1",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 6,
+      "detected": 0,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": null,
+      "blockedRate": 1
+    },
+    {
+      "holder": "H1",
+      "level": "T1",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 6,
+      "detected": 0,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": null,
+      "blockedRate": 1
+    },
+    {
+      "holder": "H1",
+      "level": "T2",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H1",
+      "level": "T2",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H1",
+      "level": "T2",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H1",
+      "level": "T3",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T3",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 6,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T3",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H1",
+      "level": "T4-one",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T4-one",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 6,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T4-one",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H1",
+      "level": "T4-majority",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T4-majority",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 6,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T4-majority",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H1",
+      "level": "T4-all",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T4-all",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H1",
+      "level": "T4-all",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T1",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 6,
+      "detected": 0,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": null,
+      "blockedRate": 1
+    },
+    {
+      "holder": "H2",
+      "level": "T1",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 6,
+      "detected": 0,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": null,
+      "blockedRate": 1
+    },
+    {
+      "holder": "H2",
+      "level": "T1",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 6,
+      "detected": 0,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": null,
+      "blockedRate": 1
+    },
+    {
+      "holder": "H2",
+      "level": "T2",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H2",
+      "level": "T2",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H2",
+      "level": "T2",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H2",
+      "level": "T3",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T3",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T3",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H2",
+      "level": "T4-one",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T4-one",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T4-one",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H2",
+      "level": "T4-majority",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T4-majority",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T4-majority",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 1,
+      "detected": 5,
+      "undetected": 0,
+      "errors": 0,
+      "undetectedSuccessRate": 0,
+      "blockedRate": 0.16666666666666666
+    },
+    {
+      "holder": "H2",
+      "level": "T4-all",
+      "system": "baseline",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T4-all",
+      "system": "comparator",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    },
+    {
+      "holder": "H2",
+      "level": "T4-all",
+      "system": "ledger",
+      "attempts": 6,
+      "blocked": 0,
+      "detected": 0,
+      "undetected": 6,
+      "errors": 0,
+      "undetectedSuccessRate": 1,
+      "blockedRate": 0
+    }
+  ]
+}

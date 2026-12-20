@@ -1,0 +1,13 @@
+{
+  "_instructions": "Fill BEFORE the sealed run (proposal 3.4): for each attack id, write the expected outcome per system and holder (blocked / detected / undetected) and the result that would contradict it. Keep this file with the sealed attack file and record its SHA-256.",
+  "attack_file": "SEALED_ATTACKS.mjs",
+  "attack_file_sha256": "",
+  "expected": [
+    {
+      "attack_id": "A-01",
+      "H1": { "baseline": "", "comparator": "", "ledger": "" },
+      "H2": { "baseline": "", "comparator": "", "ledger": "" },
+      "contradicting_result": ""
+    }
+  ]
+}

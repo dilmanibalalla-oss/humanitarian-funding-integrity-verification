@@ -1,0 +1,17 @@
+{
+  "name": "evidence-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Permissioned evidence ledger (Solidity) for the funding-record integrity experiment",
+  "scripts": {
+    "compile": "node scripts/compile.cjs",
+    "node": "node scripts/start-node.cjs",
+    "deploy": "node scripts/compile.cjs && node scripts/deploy.cjs",
+    "test": "node scripts/compile.cjs && node --test \"test/*.test.cjs\""
+  },
+  "dependencies": {
+    "ethers": "6.18.0",
+    "hardhat": "2.30.0",
+    "solc": "0.8.28"
+  }
+}

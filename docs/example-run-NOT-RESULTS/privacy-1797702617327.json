@@ -1,0 +1,65 @@
+{
+  "id": "privacy-1797702617327",
+  "at": "2026-12-19T17:50:17.327Z",
+  "checks": [
+    {
+      "id": "P1",
+      "name": "Field exclusion (ledger)",
+      "pass": true,
+      "detail": "194 ledger transactions (calldata, event data, contract state) scanned for 291 distinct record values of 4+ characters (UTF-8). Matches: 0. Readable text on the ledger: NEW_ENTRY, V1, REPUBLICATION_UPDATE, V2, V3, REPUBLICATION_REMOVAL (unexpected: 0).",
+      "hits": []
+    },
+    {
+      "id": "P2",
+      "name": "Guessing resistance",
+      "pass": true,
+      "detail": "Observer who knows all fields of all 106 live records can confirm 0 digests without the salt. Without salting, all 106 would be confirmable. Tokens confirmable without the publisher's key: 0."
+    },
+    {
+      "id": "P3",
+      "name": "Access control (record store)",
+      "pass": true,
+      "detail": "Reader view returns restricted fields for 0 of 106 records. Limitation: enforced in the application layer; MongoDB user roles are not configured in this build."
+    },
+    {
+      "id": "P4",
+      "name": "Disclosure per actor",
+      "pass": null,
+      "detail": "Design table (not a test).",
+      "table": [
+        {
+          "actor": "Record-store administrator (T2)",
+          "reads": "All record fields in the record store, salts",
+          "infers": "—"
+        },
+        {
+          "actor": "Ordinary user",
+          "reads": "Records without restricted fields (amount, currency, provider)",
+          "infers": "—"
+        },
+        {
+          "actor": "Ledger node operator (Org1/Org2/Org3)",
+          "reads": "Tokens, salted digests, versions, version links, reason codes, approver role, times",
+          "infers": "Number and timing of changes per token; not values"
+        },
+        {
+          "actor": "Independent verifier",
+          "reads": "Full records (read-only, recorded as a disclosure) + all evidence",
+          "infers": "Everything needed to recompute digests"
+        },
+        {
+          "actor": "External reader",
+          "reads": "The published IATI file (public)",
+          "infers": "Cannot link tokens to records without the publisher's token key"
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Comparator parity",
+      "pass": true,
+      "detail": "Comparator evidence log, approvals and external digest scanned: 0 matches. Backups (9 copies) contain full records BY DESIGN in every system, like any database backup.",
+      "hits": []
+    }
+  ]
+}

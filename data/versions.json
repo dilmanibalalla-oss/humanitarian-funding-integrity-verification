@@ -1,0 +1,9 @@
+{
+  "_note": "Manifest of the REAL UNDP Sri Lanka IATI files (proposal Section 3.2). SHA-256 values match dataset/raw-versions/SHA256SUMS.txt (12 Dec 2026). Versions are loaded in this order. Add weekly copies at the end.",
+  "source": "UNDP Sri Lanka IATI activity file (IATI Standard 2.03), publisher undp-lka; licence listed as cc-by on the IATI Dashboard (accessed 12 Dec 2026)",
+  "versions": [
+    { "label": "V1", "file": "versions/V1_2026-03-03.xml", "generated": "2026-03-03T13:06:03", "origin": "Internet Archive capture (8 Mar 2026) of the UNDP source URL", "sha256": "7c0542f79b5a7d3310f96f0064e845ba36c1e2339154cc75c09a5b444d0579fd" },
+    { "label": "V2", "file": "versions/V2_2026-10-05.xml", "generated": "2026-10-05T16:03:20", "origin": "Student download, October 2026 (core version)", "sha256": "ce885a51e01adca1d733b374e05397cbc0cebf720b7be414435781774002da81" },
+    { "label": "V3", "file": "versions/V3_2026-12-07.xml", "generated": "2026-12-07T14:30:47", "origin": "Student download, 12/13 Dec 2026", "sha256": "a322267c2d7415e6ff8f09e844e5a588a09621a3a4911e4c0385ad1143f06130" }
+  ]
+}

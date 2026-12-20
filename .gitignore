@@ -1,0 +1,8 @@
+node_modules/
+client/dist/
+blockchain/artifacts/
+blockchain/deployments/
+server/results/*.json
+server/results/*.csv
+server/.env
+.env

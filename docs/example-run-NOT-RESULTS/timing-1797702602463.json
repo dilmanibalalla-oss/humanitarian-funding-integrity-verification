@@ -1,0 +1,260 @@
+{
+  "id": "timing-1797702602463",
+  "at": "2026-12-19T17:50:02.463Z",
+  "runs": 5,
+  "note": "Only 5 runs. The proposal requires 30 runs for reported results.",
+  "environment": {
+    "node": "v22.23.5",
+    "platform": "linux",
+    "chain": "Hardhat local node (automine), one process"
+  },
+  "ledgerGasMedian": 174451,
+  "summary": {
+    "baseline": {
+      "processingMsPerChange": {
+        "median": 2.5295195000071544,
+        "min": 2.4425814999849536,
+        "max": 3.1856969999935245
+      },
+      "verificationMs": {
+        "median": 5.235117000003811,
+        "min": 4.307567000010749,
+        "max": 5.430494000000181
+      },
+      "evidenceBytesPerRecord": {
+        "median": 1024.698113207547,
+        "min": 1024.698113207547,
+        "max": 1024.698113207547
+      },
+      "storageMethod": "logical BSON size of evidence log + approvals"
+    },
+    "comparator": {
+      "processingMsPerChange": {
+        "median": 2.2899969999998575,
+        "min": 2.153817500002333,
+        "max": 2.982850500004133
+      },
+      "verificationMs": {
+        "median": 70.22834299999522,
+        "min": 67.37788600000204,
+        "max": 87.00216299999738
+      },
+      "evidenceBytesPerRecord": {
+        "median": 1376.0283018867924,
+        "min": 1376.0283018867924,
+        "max": 1376.0283018867924
+      },
+      "storageMethod": "logical BSON size of evidence log + approvals + external digest"
+    },
+    "ledger": {
+      "processingMsPerChange": {
+        "median": 41.754073499992955,
+        "min": 41.255403999995906,
+        "max": 42.78544599999441
+      },
+      "verificationMs": {
+        "median": 175.45216600000276,
+        "min": 167.2485239999951,
+        "max": 185.70640699999058
+      },
+      "evidenceBytesPerRecord": {
+        "median": 1288.754716981132,
+        "min": 1288.754716981132,
+        "max": 1288.754716981132
+      },
+      "storageMethod": "on-chain state estimated from the storage layout (49696 B) + event logs (86912 B); Hardhat's own database files are not measured"
+    }
+  },
+  "perRun": [
+    {
+      "run": 1,
+      "processingMedianMs": {
+        "baseline": 3.1856969999935245,
+        "comparator": 2.982850500004133,
+        "ledger": 42.78544599999441
+      },
+      "verifyMs": {
+        "baseline": 4.870138999976916,
+        "comparator": 87.00216299999738,
+        "ledger": 185.70640699999058
+      },
+      "changes": 194,
+      "ledgerGasMedian": 174451,
+      "storage": {
+        "baseline": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 108618,
+          "evidenceBytesPerRecord": 1024.698113207547,
+          "method": "logical BSON size of evidence log + approvals"
+        },
+        "comparator": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 145859,
+          "evidenceBytesPerRecord": 1376.0283018867924,
+          "method": "logical BSON size of evidence log + approvals + external digest"
+        },
+        "ledger": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 136608,
+          "evidenceBytesPerRecord": 1288.754716981132,
+          "method": "on-chain state estimated from the storage layout (49696 B) + event logs (86912 B); Hardhat's own database files are not measured"
+        }
+      }
+    },
+    {
+      "run": 2,
+      "processingMedianMs": {
+        "baseline": 2.5295195000071544,
+        "comparator": 2.205687499998021,
+        "ledger": 41.754073499992955
+      },
+      "verifyMs": {
+        "baseline": 5.326943000021856,
+        "comparator": 67.37788600000204,
+        "ledger": 167.2485239999951
+      },
+      "changes": 194,
+      "ledgerGasMedian": 174451,
+      "storage": {
+        "baseline": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 108618,
+          "evidenceBytesPerRecord": 1024.698113207547,
+          "method": "logical BSON size of evidence log + approvals"
+        },
+        "comparator": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 145859,
+          "evidenceBytesPerRecord": 1376.0283018867924,
+          "method": "logical BSON size of evidence log + approvals + external digest"
+        },
+        "ledger": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 136608,
+          "evidenceBytesPerRecord": 1288.754716981132,
+          "method": "on-chain state estimated from the storage layout (49696 B) + event logs (86912 B); Hardhat's own database files are not measured"
+        }
+      }
+    },
+    {
+      "run": 3,
+      "processingMedianMs": {
+        "baseline": 2.4425814999849536,
+        "comparator": 2.153817500002333,
+        "ledger": 41.255403999995906
+      },
+      "verifyMs": {
+        "baseline": 5.430494000000181,
+        "comparator": 71.44575099999201,
+        "ledger": 178.47689399999217
+      },
+      "changes": 194,
+      "ledgerGasMedian": 174451,
+      "storage": {
+        "baseline": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 108618,
+          "evidenceBytesPerRecord": 1024.698113207547,
+          "method": "logical BSON size of evidence log + approvals"
+        },
+        "comparator": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 145859,
+          "evidenceBytesPerRecord": 1376.0283018867924,
+          "method": "logical BSON size of evidence log + approvals + external digest"
+        },
+        "ledger": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 136608,
+          "evidenceBytesPerRecord": 1288.754716981132,
+          "method": "on-chain state estimated from the storage layout (49696 B) + event logs (86912 B); Hardhat's own database files are not measured"
+        }
+      }
+    },
+    {
+      "run": 4,
+      "processingMedianMs": {
+        "baseline": 2.4992705000040587,
+        "comparator": 2.2899969999998575,
+        "ledger": 41.4387155000004
+      },
+      "verifyMs": {
+        "baseline": 5.235117000003811,
+        "comparator": 70.22834299999522,
+        "ledger": 175.45216600000276
+      },
+      "changes": 194,
+      "ledgerGasMedian": 174439,
+      "storage": {
+        "baseline": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 108618,
+          "evidenceBytesPerRecord": 1024.698113207547,
+          "method": "logical BSON size of evidence log + approvals"
+        },
+        "comparator": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 145859,
+          "evidenceBytesPerRecord": 1376.0283018867924,
+          "method": "logical BSON size of evidence log + approvals + external digest"
+        },
+        "ledger": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 136608,
+          "evidenceBytesPerRecord": 1288.754716981132,
+          "method": "on-chain state estimated from the storage layout (49696 B) + event logs (86912 B); Hardhat's own database files are not measured"
+        }
+      }
+    },
+    {
+      "run": 5,
+      "processingMedianMs": {
+        "baseline": 2.8175580000097398,
+        "comparator": 2.784033999996609,
+        "ledger": 42.034732500003884
+      },
+      "verifyMs": {
+        "baseline": 4.307567000010749,
+        "comparator": 68.30371499998728,
+        "ledger": 167.8974370000069
+      },
+      "changes": 194,
+      "ledgerGasMedian": 174439,
+      "storage": {
+        "baseline": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 108618,
+          "evidenceBytesPerRecord": 1024.698113207547,
+          "method": "logical BSON size of evidence log + approvals"
+        },
+        "comparator": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 145859,
+          "evidenceBytesPerRecord": 1376.0283018867924,
+          "method": "logical BSON size of evidence log + approvals + external digest"
+        },
+        "ledger": {
+          "liveRecords": 106,
+          "recordBytes": 80803,
+          "evidenceBytes": 136608,
+          "evidenceBytesPerRecord": 1288.754716981132,
+          "method": "on-chain state estimated from the storage layout (49696 B) + event logs (86912 B); Hardhat's own database files are not measured"
+        }
+      }
+    }
+  ]
+}
